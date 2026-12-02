@@ -1,0 +1,418 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Secret Invitation ❤️</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 25px 15px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: linear-gradient(135deg, #ffd1dc, #e6c7ff);
+        }
+
+        .card {
+            background: white;
+            width: 100%;
+            max-width: 430px;
+            padding: 30px 20px;
+            border-radius: 25px;
+            box-shadow: 0 8px 25px #bd8ba9;
+            animation: appear 0.7s ease;
+        }
+
+        .page {
+            display: none;
+        }
+
+        #page1 {
+            display: block;
+        }
+
+        h1 {
+            color: #e75480;
+        }
+
+        p {
+            color: #555;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .emoji {
+            font-size: 85px;
+            margin: 15px;
+        }
+
+        button {
+            background: #e75480;
+            color: white;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 25px;
+            font-size: 16px;
+            margin: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #c2185b;
+            transform: scale(1.05);
+        }
+
+        .option {
+            display: block;
+            width: 90%;
+            margin: 12px auto;
+        }
+
+        #countdown {
+            color: #e75480;
+            font-size: 20px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        .memory-image {
+            width: 100%;
+            max-width: 650px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px #e8b4c8;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- PAGE 1: SECRET ENVELOPE -->
+
+    <div class="card page" id="page1">
+
+        <h1>Hey Bestie! ❤️</h1>
+
+        <div class="emoji">💌</div>
+
+        <h2>Someone has a surprise for you!</h2>
+
+        <p>I have a little secret to share...</p>
+
+        <button onclick="showPage(2)">
+            Open Me ❤️
+        </button>
+
+    </div>
+
+
+    <!-- PAGE 2: FRIENDSHIP QUIZ -->
+
+    <div class="card page" id="page2">
+
+        <h1>Let's Play! 😂</h1>
+
+        <div class="emoji">🥰</div>
+
+        <h2>Who talks more?</h2>
+
+        <button class="option" onclick="quizAnswer('You! 😂')">
+            You 😂
+        </button>
+
+        <button class="option" onclick="quizAnswer('Definitely me! 😎')">
+            Me 😎
+        </button>
+
+        <p id="quizResult"></p>
+
+        <button onclick="showPage(3)">
+            Next Surprise 🎁
+        </button>
+
+    </div>
+
+
+    <!-- PAGE 3: FRIENDSHIP MEMORIES -->
+
+    <div class="card page" id="page3">
+
+        <h1>Friendship Memories 📸</h1>
+
+        <img
+            src="images/friendship.jpg"
+            alt="Three friends friendship memories"
+            class="memory-image"
+        >
+
+        <h2>Good friends make life brighter! 💗</h2>
+
+        <p>
+            Every friendship has beautiful memories.
+            Every moment becomes special when we are together.
+        </p>
+
+        <h2>Forever and Always! ❤️</h2>
+
+        <p>
+            No matter where life takes us,
+            our friendship will always be special. 🥰
+        </p>
+
+        <button onclick="showPage(4)">
+            See Your Invitation 🎁
+        </button>
+
+    </div>
+
+
+    <!-- PAGE 4: INVITATION -->
+
+    <div class="card page" id="page4">
+
+        <div class="emoji">🎉💗</div>
+
+        <h1>Surprise!</h1>
+
+        <h2>YOU ARE INVITED!</h2>
+
+        <p>
+            Hey Bestie! Let's meet this Saturday
+            and spend some quality time together.
+        </p>
+
+        <h3>📅 Saturday, 5th December 2026</h3>
+
+        <h3>⏰ Time: 11:00 AM</h3>
+
+        <h3>📍 Vaalai Virundhu Restaurant</h3>
+
+        <p>
+            5th Floor, 701, 7th Main Road,<br>
+            HRBR Layout 1st Block,<br>
+            Kalyan Nagar, Bengaluru,<br>
+            Karnataka - 560043
+        </p>
+
+        <a
+            href="https://www.google.com/maps/search/?api=1&query=5th+Floor%2C+701%2C+7th+Main+Rd%2C+HRBR+Layout+1st+Block%2C+Kalyan+Nagar%2C+Bengaluru%2C+Karnataka+560043"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            <button>📍 Find the Restaurant</button>
+        </a>
+
+        <p>
+            Lots of laughter, chatting, delicious food
+            and beautiful memories await us! ❤️
+        </p>
+
+        <p style="color:#e75480; font-weight:bold;">
+            Dress up, show up and get ready for fun! 💃❤️
+        </p>
+
+        <button onclick="showPage(5)">
+            One More Thing 💕
+        </button>
+
+    </div>
+
+
+    <!-- PAGE 5: COUNTDOWN -->
+
+    <div class="card page" id="page5">
+
+        <div class="emoji">⏳</div>
+
+        <h1>Countdown Begins!</h1>
+
+        <p>Time until our meeting:</p>
+
+        <div id="countdown">Loading...</div>
+
+        <p>Can't wait to see you! 🥰</p>
+
+        <button onclick="showPage(6)">
+            Final Surprise ❤️
+        </button>
+
+    </div>
+
+
+    <!-- PAGE 6: FINAL MESSAGE -->
+
+    <div class="card page" id="page6">
+
+        <div class="emoji">💖🌸</div>
+
+        <h1>One Last Question!</h1>
+
+        <h2>Will you come and meet me?</h2>
+
+        <button onclick="yesClicked()">
+            YES! ❤️
+        </button>
+
+        <button onclick="maybeClicked()">
+            Let Me Think 😂
+        </button>
+
+        <p id="finalMessage"></p>
+        <button onclick="showPage(7)">
+         Read My Last Message 💌
+</button>
+
+    </div>
+
+    <!-- PAGE 7: FRIENDSHIP MESSAGE -->
+
+<div class="card page" id="page7">
+
+    <div class="emoji">🥹💗🌸</div>
+
+    <h1>Our Friendship Forever</h1>
+
+    <h2>To My Beautiful Bestie ❤️</h2>
+
+    <p>
+        Thank you for all the laughs, silly talks,
+        crazy moments and beautiful memories.
+    </p>
+
+    <p>
+        I don't know what the future holds,
+        but I hope we always stay this close.
+    </p>
+
+    <h2>Distance may change, but true friendship never does! 💕</h2>
+
+    <p>Lots of love, Bestie! 🫂</p>
+
+    <div class="emoji">💖🌷✨</div>
+
+    <h2>See You on Saturday! 🎉</h2>
+
+    <h2>See You on Saturday! 🎉</h2>
+
+<button onclick="showPage(1)">
+    🔄 Start Again
+</button>
+
+</div>
+
+    <script>
+
+        // Move between pages
+
+        function showPage(number) {
+
+            document.querySelectorAll(".page").forEach(page => {
+                page.style.display = "none";
+            });
+
+            document.getElementById("page" + number).style.display = "block";
+
+            window.scrollTo(0, 0);
+        }
+
+
+        // Quiz answer
+
+        function quizAnswer(answer) {
+
+            document.getElementById("quizResult").innerHTML =
+                "Haha! " + answer + " Anyway, we are besties! ❤️";
+
+        }
+
+
+        // Final YES button
+
+        function yesClicked() {
+
+            document.getElementById("finalMessage").innerHTML =
+                "Yayyyyy! 🥳 See you on Saturday! Love you bestie! ❤️";
+
+        }
+
+
+        // Maybe button
+
+        function maybeClicked() {
+
+            document.getElementById("finalMessage").innerHTML =
+                "No excuses! 😂 I'm waiting for you! 💕";
+
+        }
+
+
+        // Countdown to Saturday, December 5, 2026 at 11:00 AM
+
+        const meetingDate = new Date(2026, 11, 5, 11, 0, 0);
+
+
+        function updateCountdown() {
+
+            const now = new Date();
+
+            const difference = meetingDate - now;
+
+            if (difference <= 0) {
+
+                document.getElementById("countdown").innerHTML =
+                    "It's meeting time! 🎉";
+
+                return;
+
+            }
+
+            const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+
+            const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
+
+            const minutes = Math.floor((difference / (1000 * 60)) % 60);
+
+            const seconds = Math.floor((difference / 1000) % 60);
+
+
+            document.getElementById("countdown").innerHTML =
+                days + " Days <br>" +
+                hours + " Hours <br>" +
+                minutes + " Minutes <br>" +
+                seconds + " Seconds";
+
+        }
+
+
+        updateCountdown();
+
+        setInterval(updateCountdown, 1000);
+
+    </script>
+
+</body>
+
+</html>
