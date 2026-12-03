@@ -317,9 +317,54 @@
 
     <h2>See You on Saturday! 🎉</h2>
 
-<button onclick="showPage(1)">
+     <button onclick="showPage(8)">
+     Write Your Thoughts 💌
+     </button>
+
+    <button onclick="showPage(1)">
     🔄 Start Again
-</button>
+    </button>
+
+    </div>
+
+
+    <!-- PAGE 8: YOUR THOUGHTS -->
+
+   <div class="card page" id="page8">
+
+    <div class="emoji">🥰💌🌸</div>
+
+    <h1>A Little Space for You</h1>
+
+    <h2>What do you think about our friendship? ❤️</h2>
+
+    <p>
+        Share your favourite memory, a sweet message
+        or anything you want to tell me.
+    </p>
+
+    <textarea
+        id="friendThought"
+        placeholder="Write your thoughts here... 💕"
+        rows="5"
+        style="width:100%; padding:15px;
+        border:2px solid #f3b6cc;
+        border-radius:15px;
+        font-size:16px;
+        resize:vertical;">
+    </textarea>
+
+    <br>
+
+    <button onclick="saveThought()">
+        Send My Message ❤️
+    </button>
+
+    <p id="thoughtResult"></p>
+
+    <button onclick="showPage(1)">
+        🔄 Start Again
+    </button>
 
 </div>
 
@@ -410,6 +455,22 @@
         updateCountdown();
 
         setInterval(updateCountdown, 1000);
+
+
+
+        function saveThought() {
+
+    const thought = document.getElementById("friendThought").value.trim();
+
+    if (thought === "") {
+        document.getElementById("thoughtResult").textContent =
+            "Please write something first! 💗";
+        return;
+    }
+
+    document.getElementById("thoughtResult").textContent =
+        "Your message is beautiful! Thank you, Bestie! ❤️";
+}
 
     </script>
 
